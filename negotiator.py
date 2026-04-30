@@ -3,7 +3,7 @@ from openai import OpenAI
 
 # 🔴 PASTE YOUR GROQ KEY HERE (for now)
 client = OpenAI(
-    api_key="xxxxxxxxxxxxxxxxxxxxx",
+    api_key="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",
     base_url="https://api.groq.com/openai/v1"
 )
 df = pd.read_csv("data.csv")
